@@ -1,2 +1,3 @@
 # .github
-Corunner is an AI coworker that runs alongside every employee, helping them find answers, automate work, and accomplish more every day.
+
+Corunner is an intelligent AI code reviewer. It reviews every pull request against your codebase, product, industry and compliance requirements.

@@ -1,89 +1,59 @@
 <div align="center">
 
-# Meet Corunner, Your AI Coworker
+# Corunner
 
-### An AI coworker that runs alongside every employee, helping them find answers, automate work, and accomplish more every day.
+### The intelligent AI code reviewer
 
-**Less time searching. Less time on repetitive tasks. More time doing meaningful work.**
+**AI codes. Corunner validates.**
+
+Corunner reviews every pull request against your codebase, product, industry and compliance requirements.
 
 [![Explore Corunner](https://img.shields.io/badge/Explore_Corunner-ff570a?style=for-the-badge)](https://corunner.ai/)
-[![Get Started](https://img.shields.io/badge/Get_Started-171717?style=for-the-badge)](https://corunner.ai/)
+[![Book a demo](https://img.shields.io/badge/Book_a_demo-171717?style=for-the-badge)](https://corunner.ai/demo)
 
 </div>
 
 ---
 
-## An AI Coworker for Everyone
+## Review pull requests with full context
 
-Good work shouldn't slow down because an answer is buried in a document, an update is scattered across tools, or a repetitive task takes another hour.
+Generic checks look at a diff in isolation. Corunner reviews each pull request like a senior engineering lead who understands your repositories, your product requirements, your industry and the compliance rules you configure.
 
-**Corunner runs alongside your team, right where work happens.** Ask a question, get the context you need, or let Corunner help move a task forward. From engineers and support teams to sales and new joiners, everyone gets an AI coworker to help them make progress.
+- **Your codebase:** considers relevant connected repository context and dependencies, not just the changed files.
+- **Your product:** checks changes against the ticket or requirement when it is available through your integrations, and flags potential mismatches.
+- **Your industry and compliance requirements:** tell Corunner your industry, regions, data types and applicable standards. It turns that context into review rules and checks each one on every pull request.
+- **Evidence you can act on:** findings name the affected code and the rule it violates, with evidence and a recommended fix.
 
-Corunner doesn't ask employees to learn another daily-use dashboard. It works through familiar tools such as **Slack, Microsoft Teams, Jira, Linear, GitHub, Notion, and Confluence**, alongside other connected systems. An admin connects the organization's tools, and employees work with Corunner in their existing workflow.
+Corunner works with **GitHub, GitLab and Bitbucket**. It reviews pull requests whether they were written by people or by coding agents.
 
-## What Can You Do With Corunner?
+## Built to keep engineers in charge
 
-| What you need | How Corunner helps |
+- **Your engineers stay accountable.** Corunner identifies issues earlier and reduces repetitive review work. It does not replace human reviewers or release decisions.
+- **It does not certify compliance.** Corunner helps catch code-level risks and violations of your configured rules before production. It does not replace formal assessments, audits or certification.
+- **No source code stored.** Corunner keeps only metadata when a pull request is merged, to give later answers the context they need.
+- **Human approval by default.** Actions that touch production systems, customers or people ask for approval first.
+
+## More than code review
+
+The same connected intelligence supports the rest of your team's work, in **Slack** and **Microsoft Teams**:
+
+| Use case | What Corunner helps with |
 | --- | --- |
-| **Find answers without hunting** | Ask about projects, product features, past decisions, documentation, tickets, and code across connected tools. |
-| **Get repetitive work off your plate** | Automate routine updates, follow-ups, standups, and other recurring tasks. |
-| **Solve problems faster** | Investigate production issues using connected code, tickets, and observability data to surface relevant evidence. |
-| **Keep work moving** | Get project context, identify blockers, coordinate follow-ups, and create or update work items with appropriate permissions and approvals. |
-| **Get up to speed quickly** | Help new joiners find the people, decisions, documentation, and context they need to start contributing. |
-| **Stay focused on what matters** | Spend less time switching between tools and chasing information, and more time on work that moves your goals forward. |
-
-## Built for Every Role
-
-**👩‍💻 Engineering:** Understand code and past decisions, plan work, investigate bugs, and debug production issues with evidence.
-
-**🎧 Customer Support:** Find accurate product context and relevant issue history so customers get answers faster.
-
-**🤝 Sales:** Understand product capabilities, find answers to customer questions, and stay informed as the product changes.
-
-**🚀 New Joiners:** Ask questions freely, understand ongoing projects, and start making meaningful contributions sooner.
-
-**📋 Team Leads and Managers:** Get visibility into progress, dependencies, and blockers while reducing manual status checks and follow-ups.
-
-**🌍 Everyone Else:** Find what you need, automate routine work, and move forward without waiting for someone to point you in the right direction.
-
-## Work With Corunner Where You Already Work
-
-Corunner brings useful organizational context together from the systems your company connects. Instead of searching through different apps or asking the same question in multiple channels, you can ask your AI coworker in the tools you already use.
-
-For example:
-
-> **"What was the reason behind this feature decision?"**  
-> Corunner helps find the relevant discussions and documentation.
-
-> **"Help me investigate this production error."**  
-> Corunner can examine available logs and code context and help surface supporting evidence.
-
-> **"Summarize what's changed in this project."**  
-> Corunner helps pull together relevant updates and work items.
-
-> **"Follow up on these open tasks every morning."**  
-> Corunner can help set up recurring workflows, with permissions and approvals where required.
-
-The goal isn't to replace your teammates. **It's to help every teammate spend more time doing their best work.**
-
-## Why We're Building Corunner
-
-Teams have more tools and more information than ever, yet everyday work can still feel unnecessarily hard. Knowledge gets scattered. Repetitive tasks pile up. People spend time finding context rather than acting on it.
-
-We believe every employee deserves a coworker that helps them keep moving.
-
-**That's why we're building Corunner:** an AI coworker that runs alongside people, connects the context they need, and helps them accomplish more together.
+| **Production debugging** | Investigate incidents using connected code, tickets and observability data. |
+| **Intelligent automations** | Automate routine updates, follow-ups and recurring tasks, with permissions and approvals. |
+| **Organizational knowledge** | Find answers and past decisions across your connected tools. |
+| **Project intelligence** | Get project context, spot blockers and keep work moving. |
+| **Automated standups** | Run async standups with reminders and a daily summary. |
+| **Document generation** | Keep documentation up to date as work changes. |
 
 ---
 
 <div align="center">
 
-### Your next step starts here.
-
-**Bring an AI coworker alongside your team.**
+### Ship with confidence.
 
 [**Explore Corunner →**](https://corunner.ai/)
 
-[Website](https://corunner.ai/) · [GitHub](https://github.com/CorunnerAI)
+[Website](https://corunner.ai/) · [Docs](https://docs.corunner.ai/) · [LinkedIn](https://www.linkedin.com/company/corunnerai) · [X](https://x.com/corunnerai)
 
 </div>
